@@ -2,7 +2,7 @@
 내 대학생활 이곳에 잠들다.
 
 ## Public Assignments
-*  : CSED332 - 소프트웨어설계방법  
+* CSED332 - 소프트웨어설계방법  
 [https://github.com/zlfn/cs332-assign]  
 [https://github.com/zlfn/cs332-project]
 * CSED702D - 특론: 컴퓨터시스템설계  
